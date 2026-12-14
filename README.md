@@ -9,6 +9,7 @@ pnpm install   # 처음 한 번
 pnpm dev       # 개발 서버
 pnpm build     # 배포용 빌드
 pnpm lint      # 코드 검사
+pnpm test      # 테스트
 ```
 
 ## 문서
