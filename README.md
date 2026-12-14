@@ -1,32 +1,18 @@
-# React + TypeScript + Vite
+# snap-note
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+자격증 공부하면서 틀린 문제와 단어, 외울 문장을 반복 복습하기 위한 암기 앱. (개발 중)
 
-Currently, two official plugins are available:
+## 실행
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+pnpm install   # 처음 한 번
+pnpm dev       # 개발 서버
+pnpm build     # 배포용 빌드
+pnpm lint      # 코드 검사
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 문서
+
+- [기획](docs/planning.md)
+- [구조](docs/architecture.md)
+- [세부 사항 메모](docs/details.md)
