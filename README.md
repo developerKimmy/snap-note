@@ -16,4 +16,5 @@ pnpm test      # 테스트
 
 - [기획](docs/planning.md)
 - [구조](docs/architecture.md)
+- [가져오기 JSON 형식](docs/import-json.md)
 - [세부 사항 메모](docs/details.md)

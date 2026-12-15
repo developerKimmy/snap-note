@@ -156,6 +156,14 @@ a {
   cursor: not-allowed;
 }
 
+button.button {
+  color: var(--text);
+}
+
+button.button.primary {
+  color: var(--on-accent);
+}
+
 button.button,
 .file-button {
   font-family: inherit;
@@ -202,7 +210,8 @@ button.button,
 }
 
 .field input,
-.field select {
+.field select,
+.field textarea {
   width: 100%;
   min-height: 44px;
   padding: 0 12px;
@@ -212,6 +221,11 @@ button.button,
   color: var(--text);
   font: inherit;
   font-size: 1rem;
+}
+
+.field textarea {
+  padding: 10px 12px;
+  resize: vertical;
 }
 
 .filters {
@@ -285,6 +299,244 @@ button.button,
 .card-meta {
   margin-top: 4px;
   font-size: 0.8125rem;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.check input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* 홈 */
+.summary {
+  display: flex;
+  gap: 48px;
+  margin: 16px 0 0;
+}
+
+.summary dt {
+  color: var(--text-muted);
+}
+
+.summary dd {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+/* 학습 시작 */
+.counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.counts legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 600;
+}
+
+.counts label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.counts label:has(:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.counts input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+/* 학습 */
+.study-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.study-top progress {
+  flex: 1;
+  min-width: 0;
+  height: 8px;
+  accent-color: var(--accent);
+}
+
+.study-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+  margin-top: 8px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.study-question {
+  color: var(--text);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.study-hint {
+  margin-bottom: 16px;
+  color: var(--text-muted);
+}
+
+.study-hint strong {
+  margin-right: 8px;
+  color: var(--text);
+}
+
+.study-question mark {
+  padding: 0 2px;
+  border-radius: 4px;
+}
+
+.study-question mark.right {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.study-question mark.wrong {
+  background: none;
+  color: var(--danger);
+  text-decoration: underline;
+}
+
+.study-question del {
+  margin-right: 4px;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+/* 빈칸 길이는 항상 같게 해서 글자 수를 알려 주지 않는다. */
+.blank {
+  display: inline-block;
+  width: 5em;
+  min-height: 1.2em;
+  vertical-align: baseline;
+  padding: 0 4px;
+  border: 0;
+  border-bottom: 2px solid var(--accent);
+  border-radius: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+}
+
+.blank.short {
+  width: 2.5em;
+}
+
+.study-input {
+  margin-top: 24px;
+}
+
+.study-result {
+  margin-bottom: 8px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.study-result.right {
+  color: var(--accent);
+}
+
+.study-result.wrong {
+  color: var(--danger);
+}
+
+.study-answer {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 1.125rem;
+}
+
+.study-answer:focus {
+  outline: none;
+}
+
+.study-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.study-actions .button {
+  flex: 1;
+  min-height: 52px;
+}
+
+.choices {
+  display: grid;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choice {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.choice:disabled {
+  cursor: default;
+}
+
+.choice.right {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.choice.wrong {
+  border-color: var(--danger);
+  color: var(--danger);
 }
 
 /* 폰: 메뉴를 엄지가 닿는 화면 아래로 내린다. */

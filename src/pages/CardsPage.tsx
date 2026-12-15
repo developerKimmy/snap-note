@@ -2,15 +2,18 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { Link } from 'react-router'
 import CardItem from '../components/CardItem.tsx'
-import { deleteCard, listCards } from '../db/cards.ts'
+import { deleteCard } from '../db/cards.ts'
+import { loadStudyData } from '../db/reviews.ts'
 import type { Card } from '../types.ts'
 
 function CardsPage() {
-  const cards = useLiveQuery(listCards)
+  const data = useLiveQuery(loadStudyData)
   const [subject, setSubject] = useState('')
   const [tag, setTag] = useState('')
+  const [onlyWrong, setOnlyWrong] = useState(false)
 
-  if (!cards) return <h1>카드 목록</h1> // 불러오는 중
+  if (!data) return <h1>카드 목록</h1> // 불러오는 중
+  const { cards, states } = data
 
   if (cards.length === 0) {
     return (
@@ -29,7 +32,10 @@ function CardsPage() {
   const subjects = [...new Set(cards.map((card) => card.subject))].sort()
   const tags = [...new Set(cards.flatMap((card) => card.tags))].sort()
   const shown = cards.filter(
-    (card) => (!subject || card.subject === subject) && (!tag || card.tags.includes(tag)),
+    (card) =>
+      (!subject || card.subject === subject) &&
+      (!tag || card.tags.includes(tag)) &&
+      (!onlyWrong || states.get(card.id)?.lastCorrect === false),
   )
 
   function handleDelete(card: Card) {
@@ -59,6 +65,15 @@ function CardsPage() {
           </select>
         </label>
       </div>
+
+      <label className="check">
+        <input
+          type="checkbox"
+          checked={onlyWrong}
+          onChange={(event) => setOnlyWrong(event.target.checked)}
+        />
+        오답만 보기 (마지막으로 풀었을 때 틀린 카드)
+      </label>
 
       <p role="status">{shown.length}장</p>
       <ul className="card-list">

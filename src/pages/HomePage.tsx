@@ -1,13 +1,14 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
-import { listCards } from '../db/cards.ts'
+import NothingToStudy from '../components/NothingToStudy.tsx'
+import { loadStudyData } from '../db/reviews.ts'
 
 function HomePage() {
-  const cards = useLiveQuery(listCards)
+  const data = useLiveQuery(loadStudyData)
 
-  if (!cards) return <h1>오늘의 복습</h1> // 불러오는 중
+  if (!data) return <h1>오늘의 복습</h1> // 불러오는 중
 
-  if (cards.length === 0) {
+  if (data.cards.length === 0) {
     return (
       <>
         <h1>오늘의 복습</h1>
@@ -21,13 +22,31 @@ function HomePage() {
     )
   }
 
+  if (data.due.length + data.fresh.length === 0) {
+    return (
+      <>
+        <h1>오늘의 복습</h1>
+        <NothingToStudy nextDue={data.nextDue} />
+      </>
+    )
+  }
+
   return (
     <>
       <h1>오늘의 복습</h1>
-      <p>카드 {cards.length}장이 저장되어 있습니다. 학습 기능은 준비 중입니다.</p>
+      <dl className="summary">
+        <div>
+          <dt>복습할 카드</dt>
+          <dd>{data.due.length}장</dd>
+        </div>
+        <div>
+          <dt>새 카드</dt>
+          <dd>{data.fresh.length}장</dd>
+        </div>
+      </dl>
       <div className="actions">
-        <Link to="/cards" className="button primary">
-          카드 목록 보기
+        <Link to="/study" className="button primary">
+          학습하기
         </Link>
       </div>
     </>
