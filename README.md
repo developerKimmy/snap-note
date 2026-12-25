@@ -2,9 +2,16 @@
 
 자격증 공부하면서 틀린 문제와 단어, 외울 문장을 반복 복습하기 위한 암기 앱. (개발 중)
 
+## 구조
+
+- `ui/` — 웹 앱 (React + Vite + TypeScript)
+- `llm/` — 로컬 LLM에 질문하는 API (FastAPI)
+- `docs/` — 문서
+
 ## 실행
 
 ```bash
+cd ui
 pnpm install   # 처음 한 번
 pnpm dev       # 개발 서버
 pnpm build     # 배포용 빌드
