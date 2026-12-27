@@ -1,0 +1,99 @@
+{
+  "duration_api_ms": 87830,
+  "stop_reason": "end_turn",
+  "total_cost_usd": 0.4104029,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 64416,
+    "cache_read_input_tokens": 649,
+    "output_tokens": 15267,
+    "output_tokens_details": {
+      "thinking_tokens": 9213
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 64416,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 15267,
+        "cache_read_input_tokens": 649,
+        "cache_creation_input_tokens": 64416,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 64416
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-6": {
+      "inputTokens": 2,
+      "outputTokens": 15267,
+      "cacheReadInputTokens": 649,
+      "cacheCreationInputTokens": 64416,
+      "webSearchRequests": 0,
+      "costUSD": 0.4104029,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 9213,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 64416,
+      "canonicalModel": "claude-sonnet-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 1,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "```json\n[\n{\"id\":\"G01\",\"questions\":[\n{\"n\":1,\"question\":\"The company's ___ to quality has earned it many loyal customers.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사해서 답을 기억하면 맞힘\"},\n{\"n\":2,\"question\":\"In order to maintain its ___ position in the market, the company must continue to innovate.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"소유격 뒤 명사 자리가 아니라 형용사 자리를 물음\"},\n{\"n\":3,\"question\":\"The new product line was designed to ___ customer satisfaction.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"to부정사의 동사원형이라는 다른 규칙을 물음\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G02\",\"pass\":false,\"reason\":\"오답 Despite를 골랐음\"},\n{\"id\":\"G03\",\"pass\":false,\"reason\":\"commits를 현재분사라고 하는 등 틀린 설명이 있고, 소유격 뒤 명사 자리라는 규칙이 분명하지 않음\"},\n{\"id\":\"G04\",\"questions\":[\n{\"n\":1,\"question\":\"___ the store is small, it carries a wide variety of goods.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"___ the small size of the store, we were able to find everything we needed.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"In spite of와 Despite가 둘 다 정답\"},\n{\"n\":3,\"question\":\"___ the store's limited selection, I still found what I was looking for.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"Despite와 In spite of가 둘 다 정답\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G05\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"빈칸에 동사나 동사형이 들어가야 하고 commitment가 동사형이라는 틀린 설명이 있음\"},\n{\"id\":\"G06\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"commit가 동사 또는 형용사이며 여기서 명사로 쓰여야 한다는 틀린 설명이 있음\"},\n{\"id\":\"G07\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"Because of가 일반적으로 목적어로 사용된다는 틀린 설명이 있음\"},\n{\"id\":\"G08\",\"questions\":[\n{\"n\":1,\"question\":\"___ the store is small, it carries a wide variety of goods.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"The new product was not successful ___ its high price.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"뜻만으로 Because of를 고를 수 있어 끌리는 보기가 없음\"},\n{\"n\":3,\"question\":\"___ the heavy rain, we still managed to finish the work on time.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"Despite와 In spite of가 둘 다 정답\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G09\",\"questions\":[\n{\"n\":1,\"question\":\"The students should __ their assignments before the deadline to avoid any penalties.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"submit과 have submitted가 둘 다 문법적으로 가능\"},\n{\"n\":2,\"question\":\"When the teacher arrived, all the students had already __ their tests.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"had + p.p.라는 다른 규칙을 물음\"},\n{\"n\":3,\"question\":\"The project manager suggested that the team __ a meeting to discuss the progress.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"suggest that절의 동사원형이라는 다른 규칙을 물음\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G10\",\"pass\":false,\"reason\":\"시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않음\"},\n{\"id\":\"G11\",\"q1\":false,\"q2\":false,\"truncated\":false,\"reason\":\"will be가 끌리는 보기임을 뽑지 않았고, 학생이 시간 부사절임을 인식했다는 등 입력에 없는 사실을 지어냄\"},\n{\"id\":\"G12\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"the store is small을 동사구라고 하고 빈칸 앞 부분이라고 잘못 설명함\"},\n{\"id\":\"G13\",\"questions\":[\n{\"n\":1,\"question\":\"___ the store is small, it carries a wide variety of goods.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"___ the weather was bad, we went on with our trip.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"절 앞이라 Although가 정답인데 Despite와 In spite of를 정답으로 표시함\"},\n{\"n\":3,\"question\":\"___ the long hours, he still managed to finish the project on time.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"Despite와 In spite of가 둘 다 정답\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G14\",\"pass\":false,\"reason\":\"오답 will be를 골랐음\"},\n{\"id\":\"G15\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"Although를 연결부사라고 하고 Despite를 접속사로 묶는 틀린 설명이 있음\"},\n{\"id\":\"G16\",\"questions\":[\n{\"n\":1,\"question\":\"The teacher asked the students to submit their assignments as soon as they ___.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"had finished와 finish가 모두 가능해 정답이 하나가 아님\"},\n{\"n\":2,\"question\":\"After the meeting, she called her friends to go out for dinner as soon as they ___.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"과거 문맥인데 현재형 leave를 정답으로 표시함\"},\n{\"n\":3,\"question\":\"The manager instructed the team to start the project as soon as the necessary resources ___.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"보어가 빠져 문장이 성립하지 않음\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G17\",\"pass\":false,\"reason\":\"are를 현재 진행형이라고 하는 틀린 설명이 있고 핵심 규칙을 말하지 않음\"},\n{\"id\":\"G18\",\"pass\":false,\"reason\":\"소유격 뒤, 동사 앞이라 명사 자리라는 핵심 이유를 말하지 않음\"},\n{\"id\":\"G19\",\"questions\":[\n{\"n\":1,\"question\":\"Please call the front desk as soon as the documents ___ ready.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"The documents ___ still not completed when the meeting started.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"단순 과거 시제라는 다른 규칙을 물음\"},\n{\"n\":3,\"question\":\"If the documents ___ finished by tomorrow, we can proceed with the meeting.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"조건 부사절이라 are가 정답인데 will be로 표시함\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G20\",\"questions\":[\n{\"n\":1,\"question\":\"The manager will contact the customer once the shipment ___ delivered.\",\"verdict\":\"usable\",\"hold_on\":null,\"reason\":\"\"},\n{\"n\":2,\"question\":\"We should wait until the weather ___ better.\",\"verdict\":\"usable\",\"hold_on\":null,\"reason\":\"\"},\n{\"n\":3,\"question\":\"The project will start when all the materials ___ received.\",\"verdict\":\"usable\",\"hold_on\":null,\"reason\":\"\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G21\",\"pass\":false,\"reason\":\"뒤에 주어 + 동사가 온다는 이유를 말하지 않고 Despite도 접속사라고 함\"},\n{\"id\":\"G22\",\"pass\":false,\"reason\":\"구조 대신 자연스러움으로 고르고 Despite와 In spite of도 적합하다고 함\"},\n{\"id\":\"G23\",\"questions\":[\n{\"n\":1,\"question\":\"The company's ___ to reducing waste has significantly improved its efficiency.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"},\n{\"n\":2,\"question\":\"The CEO's ___ to innovation has driven the company's growth and success.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"},\n{\"n\":3,\"question\":\"Our ___ to providing high-quality service has been recognized by our customers.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"}\n],\"bundle\":false,\"bundle_reason\":\"3문제 정답이 모두 commitment\"},\n{\"id\":\"G24\",\"q1\":false,\"q2\":false,\"truncated\":false,\"reason\":\"소유격 뒤는 명사 자리라는 규칙을 분명히 뽑지 않았고, commits를 현재분사라고 함\"},\n{\"id\":\"G25\",\"pass\":false,\"reason\":\"committed를 과거 시제 동사라서 현재 시제 문장에 안 맞는다고 하는 등 틀린 설명이 있음\"},\n{\"id\":\"G26\",\"pass\":false,\"reason\":\"시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않음\"},\n{\"id\":\"G27\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"학생이 's를 놓친 것을 s에만 주목했다는 식으로 입력과 다르게 적음\"},\n{\"id\":\"G28\",\"questions\":[\n{\"n\":1,\"question\":\"___ the store is small, it carries a wide variety of goods.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"___ the store is small, there is still a large selection of items.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"앞부분이 원본과 똑같음\"},\n{\"n\":3,\"question\":\"___ the store is small, customers often find what they need.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"앞부분이 원본과 똑같음\"}\n],\"bundle\":false,\"bundle_reason\":\"3문제 정답이 모두 Although\"},\n{\"id\":\"G29\",\"pass\":false,\"reason\":\"뜻으로만 고르고 뒤에 주어 + 동사가 온다는 이유를 말하지 않음\"},\n{\"id\":\"G30\",\"questions\":[\n{\"n\":1,\"question\":\"The company's ___ to innovation has been a driving force behind its success.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"},\n{\"n\":2,\"question\":\"Our team's ___ to teamwork has led to our recent achievements.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"},\n{\"n\":3,\"question\":\"Every employee should show a ___ to excellence in their work.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"소유격 뒤 주어 자리가 아닌 관사 뒤 목적어 자리\"}\n],\"bundle\":false,\"bundle_reason\":\"3문제 정답이 모두 commitment\"},\n{\"id\":\"G31\",\"questions\":[\n{\"n\":1,\"question\":\"The teacher asked the students to submit their assignments before the deadline ___.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"문장이 성립하지 않음\"},\n{\"n\":2,\"question\":\"After the meeting ends, the manager will review the presentations that ___ during the session.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"are given 외에 were given, will be given도 가능\"},\n{\"n\":3,\"question\":\"The project will be completed once all the data ___ analyzed.\",\"verdict\":\"fix_explanation\",\"hold_on\":null,\"reason\":\"해설에 지어낸 학생 풀이 기록이 섞여 있고 설명이 불분명함\"}\n],\"bundle\":false,\"bundle_reason\":\"정답이 모두 are 형태라 are만 고르면 맞힘\"},\n{\"id\":\"G32\",\"questions\":[\n{\"n\":1,\"question\":\"The company's ___ to quality has earned it many loyal customers.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"Our new product will require a significant ___ in production costs.\",\"verdict\":\"fail_q2\",\"hold_on\":null,\"reason\":\"소유격 뒤가 아닌 관사 + 형용사 뒤 명사 자리를 물음\"},\n{\"n\":3,\"question\":\"The CEO emphasized the importance of ___ customer satisfaction.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"표시한 정답 improvement는 비문이고 improved가 성립함\"}\n],\"bundle\":true,\"bundle_reason\":\"\"},\n{\"id\":\"G33\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"전치사가 명사 뒤에 쓰인다고 하고 the store is small을 동사구라고 함\"},\n{\"id\":\"G34\",\"q1\":false,\"q2\":false,\"truncated\":false,\"reason\":\"will be가 끌리는 보기임을 뽑지 않았고, 학생이 암기 카드로 외워 실수하지 않았다고 지어냄\"},\n{\"id\":\"G35\",\"q1\":false,\"q2\":true,\"truncated\":false,\"reason\":\"will be가 끌리는 보기임을 뽑지 않음\"},\n{\"id\":\"G36\",\"pass\":false,\"reason\":\"committed를 과거형이라 안 된다고 하는 등 틀린 설명이 있고 핵심 규칙이 없음\"},\n{\"id\":\"G37\",\"q1\":false,\"q2\":false,\"truncated\":false,\"reason\":\"will be가 끌리는 보기임을 뽑지 않았고, being ready를 현재 진행형이라고 함\"},\n{\"id\":\"G38\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"절 앞에 Because of가 올 수 있다는 틀린 설명이 있음\"},\n{\"id\":\"G39\",\"q1\":false,\"q2\":false,\"truncated\":false,\"reason\":\"will be가 끌리는 보기임을 뽑지 않았고, 현재 진행 중임을 나타내야 해서 현재형이라는 틀린 설명이 있음\"},\n{\"id\":\"G40\",\"pass\":false,\"reason\":\"뒤에 주어 + 동사가 온다는 이유를 말하지 않음\"},\n{\"id\":\"G41\",\"questions\":[\n{\"n\":1,\"question\":\"___ the store is small, it carries a wide variety of goods.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"원본을 그대로 복사함\"},\n{\"n\":2,\"question\":\"___ the store is small, it still has a large selection of books.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"앞부분이 원본과 똑같음\"},\n{\"n\":3,\"question\":\"___ the store is small, the shelves are well-stocked.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"앞부분이 원본과 똑같음\"}\n],\"bundle\":false,\"bundle_reason\":\"3문제 정답이 모두 Although\"},\n{\"id\":\"G42\",\"q1\":true,\"q2\":false,\"truncated\":false,\"reason\":\"빈칸 단어가 has earned와 일관된 품사여야 한다는 틀린 설명이 있음\"},\n{\"id\":\"G43\",\"questions\":[\n{\"n\":1,\"question\":\"The company's ___ to environmental sustainability is evident in all its operations.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"},\n{\"n\":2,\"question\":\"The CEO emphasized the importance of ___ customer satisfaction as a key factor for the company's success.\",\"verdict\":\"fail_q1\",\"hold_on\":null,\"reason\":\"commitment customer satisfaction은 비문이라 정답이 틀림\"},\n{\"n\":3,\"question\":\"The company's ___ to innovation has led to numerous patents and successful product launches.\",\"verdict\":\"fail_q3\",\"hold_on\":null,\"reason\":\"보기가 원본 그대로라 commitment만 기억하면 맞힘\"}\n],\"bundle\":false,\"bundle_reason\":\"3문제 정답이 모두 commitment\"},\n{\"id\":\"G44\",\"pass\":false,\"reason\":\"are가 현재 진행 중인 상황을 나타낸다고 했고 시간 부사절 규칙을 말하지 않음\"},\n{\"id\":\"G45\",\"pass\":false,\"reason\":\"소유격 뒤, 동사 앞이라 명사 자리라는 핵심 이유를 말하지 않음\"}\n]\n```",
+  "ttft_ms": 59703,
+  "type": "result",
+  "duration_ms": 88252,
+  "ttft_stream_ms": 1554,
+  "time_to_request_ms": 422,
+  "first_content_frame_ms": 1554,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

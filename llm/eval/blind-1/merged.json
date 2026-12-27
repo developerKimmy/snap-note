@@ -1,0 +1,1537 @@
+{
+  "graders": {
+    "A": {
+      "models": [
+        "claude-opus-5-6"
+      ],
+      "cost_usd": 0.7546498
+    },
+    "B": {
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "cost_usd": 0.4104029
+    }
+  },
+  "missing": {
+    "A": [],
+    "B": []
+  },
+  "rows": [
+    {
+      "id": "G23",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G23",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to reducing waste has significantly improved its efficiency.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          },
+          {
+            "n": 2,
+            "question": "The CEO's ___ to innovation has driven the company's growth and success.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          },
+          {
+            "n": 3,
+            "question": "Our ___ to providing high-quality service has been recognized by our customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제의 정답이 모두 commitment다."
+      },
+      "B": {
+        "id": "G23",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to reducing waste has significantly improved its efficiency.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          },
+          {
+            "n": 2,
+            "question": "The CEO's ___ to innovation has driven the company's growth and success.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          },
+          {
+            "n": 3,
+            "question": "Our ___ to providing high-quality service has been recognized by our customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제 정답이 모두 commitment"
+      }
+    },
+    {
+      "id": "G01",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G01",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to quality has earned it many loyal customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사해 답만 기억해도 맞힌다."
+          },
+          {
+            "n": 2,
+            "question": "In order to maintain its ___ position in the market, the company must continue to innovate.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "명사 position을 꾸미는 형용사 자리라 소유격 뒤 주어 명사 자리 규칙이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "The new product line was designed to ___ customer satisfaction.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "to부정사의 동사원형을 묻는 문제라 원본과 규칙이 다르다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G01",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to quality has earned it many loyal customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사해서 답을 기억하면 맞힘"
+          },
+          {
+            "n": 2,
+            "question": "In order to maintain its ___ position in the market, the company must continue to innovate.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "소유격 뒤 명사 자리가 아니라 형용사 자리를 물음"
+          },
+          {
+            "n": 3,
+            "question": "The new product line was designed to ___ customer satisfaction.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "to부정사의 동사원형이라는 다른 규칙을 물음"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G43",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G43",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to environmental sustainability is evident in all its operations.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          },
+          {
+            "n": 2,
+            "question": "The CEO emphasized the importance of ___ customer satisfaction as a key factor for the company's success.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "commitment 뒤에 to가 없어 customer satisfaction과 이어지지 않으므로 표시된 답이 틀렸다."
+          },
+          {
+            "n": 3,
+            "question": "The company's ___ to innovation has led to numerous patents and successful product launches.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제의 정답이 모두 commitment다."
+      },
+      "B": {
+        "id": "G43",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to environmental sustainability is evident in all its operations.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          },
+          {
+            "n": 2,
+            "question": "The CEO emphasized the importance of ___ customer satisfaction as a key factor for the company's success.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "commitment customer satisfaction은 비문이라 정답이 틀림"
+          },
+          {
+            "n": 3,
+            "question": "The company's ___ to innovation has led to numerous patents and successful product launches.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제 정답이 모두 commitment"
+      }
+    },
+    {
+      "id": "G30",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G30",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to innovation has been a driving force behind its success.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 순서만 바뀌고 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          },
+          {
+            "n": 2,
+            "question": "Our team's ___ to teamwork has led to our recent achievements.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 순서만 바뀌고 원본과 같아 답은 commitment만 기억해도 맞힌다."
+          },
+          {
+            "n": 3,
+            "question": "Every employee should show a ___ to excellence in their work.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "관사 a 뒤의 목적어 명사 자리라 소유격 뒤 주어 명사 자리 규칙이 아니다."
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제의 정답이 모두 commitment다."
+      },
+      "B": {
+        "id": "G30",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to innovation has been a driving force behind its success.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          },
+          {
+            "n": 2,
+            "question": "Our team's ___ to teamwork has led to our recent achievements.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "보기가 원본 그대로라 commitment만 기억하면 맞힘"
+          },
+          {
+            "n": 3,
+            "question": "Every employee should show a ___ to excellence in their work.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "소유격 뒤 주어 자리가 아닌 관사 뒤 목적어 자리"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제 정답이 모두 commitment"
+      }
+    },
+    {
+      "id": "G32",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G32",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to quality has earned it many loyal customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "Our new product will require a significant ___ in production costs.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "관사 + 형용사 뒤의 목적어 명사 자리라 소유격 뒤 주어 명사 자리 규칙이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "The CEO emphasized the importance of ___ customer satisfaction.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "improvement는 customer satisfaction 앞에 바로 올 수 없어 표시된 답이 틀렸다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G32",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The company's ___ to quality has earned it many loyal customers.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "Our new product will require a significant ___ in production costs.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "소유격 뒤가 아닌 관사 + 형용사 뒤 명사 자리를 물음"
+          },
+          {
+            "n": 3,
+            "question": "The CEO emphasized the importance of ___ customer satisfaction.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "표시한 정답 improvement는 비문이고 improved가 성립함"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G19",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G19",
+        "questions": [
+          {
+            "n": 1,
+            "question": "Please call the front desk as soon as the documents ___ ready.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "The documents ___ still not completed when the meeting started.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "주절의 과거 시제를 묻는 문제라 시간·조건 부사절의 현재형 규칙이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "If the documents ___ finished by tomorrow, we can proceed with the meeting.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "조건 부사절이라 are가 정답인데 will be를 정답으로 표시했다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G19",
+        "questions": [
+          {
+            "n": 1,
+            "question": "Please call the front desk as soon as the documents ___ ready.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "The documents ___ still not completed when the meeting started.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "단순 과거 시제라는 다른 규칙을 물음"
+          },
+          {
+            "n": 3,
+            "question": "If the documents ___ finished by tomorrow, we can proceed with the meeting.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "조건 부사절이라 are가 정답인데 will be로 표시함"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G20",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G20",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The manager will contact the customer once the shipment ___ delivered.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          },
+          {
+            "n": 2,
+            "question": "We should wait until the weather ___ better.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          },
+          {
+            "n": 3,
+            "question": "The project will start when all the materials ___ received.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G20",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The manager will contact the customer once the shipment ___ delivered.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          },
+          {
+            "n": 2,
+            "question": "We should wait until the weather ___ better.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          },
+          {
+            "n": 3,
+            "question": "The project will start when all the materials ___ received.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G09",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G09",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The students should __ their assignments before the deadline to avoid any penalties.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "submit뿐 아니라 have submitted도 should 뒤에 문법적으로 가능해 정답이 하나가 아니다."
+          },
+          {
+            "n": 2,
+            "question": "When the teacher arrived, all the students had already __ their tests.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "과거완료의 과거분사를 묻는 문제라 시간 부사절의 현재형 규칙이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "The project manager suggested that the team __ a meeting to discuss the progress.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "suggest that절의 동사원형을 묻는 문제라 시간 부사절의 현재형 규칙이 아니다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G09",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The students should __ their assignments before the deadline to avoid any penalties.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "submit과 have submitted가 둘 다 문법적으로 가능"
+          },
+          {
+            "n": 2,
+            "question": "When the teacher arrived, all the students had already __ their tests.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "had + p.p.라는 다른 규칙을 물음"
+          },
+          {
+            "n": 3,
+            "question": "The project manager suggested that the team __ a meeting to discuss the progress.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "suggest that절의 동사원형이라는 다른 규칙을 물음"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G31",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G31",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The teacher asked the students to submit their assignments before the deadline ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "단수 the deadline 뒤에 are가 올 수 없고 어떤 보기를 넣어도 문장이 성립하지 않는다."
+          },
+          {
+            "n": 2,
+            "question": "After the meeting ends, the manager will review the presentations that ___ during the session.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "빈칸은 관계절이라 were given 등도 가능해 표시된 답 are given이 유일한 정답이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "The project will be completed once all the data ___ analyzed.",
+            "verdict": "usable",
+            "hold_on": null,
+            "reason": ""
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "정답이 are, are given, are로 사실상 모두 are라서 매번 are가 든 보기를 고르면 맞힌다."
+      },
+      "B": {
+        "id": "G31",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The teacher asked the students to submit their assignments before the deadline ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "문장이 성립하지 않음"
+          },
+          {
+            "n": 2,
+            "question": "After the meeting ends, the manager will review the presentations that ___ during the session.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "are given 외에 were given, will be given도 가능"
+          },
+          {
+            "n": 3,
+            "question": "The project will be completed once all the data ___ analyzed.",
+            "verdict": "fix_explanation",
+            "hold_on": null,
+            "reason": "해설에 지어낸 학생 풀이 기록이 섞여 있고 설명이 불분명함"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "정답이 모두 are 형태라 are만 고르면 맞힘"
+      }
+    },
+    {
+      "id": "G16",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G16",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The teacher asked the students to submit their assignments as soon as they ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "제출이 아직 일어나지 않은 일로 읽히면 finish도 가능해 정답이 had finished 하나로 정해지지 않는다."
+          },
+          {
+            "n": 2,
+            "question": "After the meeting, she called her friends to go out for dinner as soon as they ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "주절이 과거 called라 had left도 가능하고, 표시된 답 leave가 유일한 정답이 아니다."
+          },
+          {
+            "n": 3,
+            "question": "The manager instructed the team to start the project as soon as the necessary resources ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "주절이 과거 instructed라 were도 가능하고, are 뒤에 보어(available 등)가 없어 문장도 어색하다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G16",
+        "questions": [
+          {
+            "n": 1,
+            "question": "The teacher asked the students to submit their assignments as soon as they ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "had finished와 finish가 모두 가능해 정답이 하나가 아님"
+          },
+          {
+            "n": 2,
+            "question": "After the meeting, she called her friends to go out for dinner as soon as they ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "과거 문맥인데 현재형 leave를 정답으로 표시함"
+          },
+          {
+            "n": 3,
+            "question": "The manager instructed the team to start the project as soon as the necessary resources ___.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "보어가 빠져 문장이 성립하지 않음"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G13",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G13",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "___ the weather was bad, we went on with our trip.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "뒤가 주어 + 동사라 Although가 정답인데 Despite와 In spite of를 정답으로 표시했다."
+          },
+          {
+            "n": 3,
+            "question": "___ the long hours, he still managed to finish the project on time.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 맞아 정답이 둘이다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G13",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "___ the weather was bad, we went on with our trip.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "절 앞이라 Although가 정답인데 Despite와 In spite of를 정답으로 표시함"
+          },
+          {
+            "n": 3,
+            "question": "___ the long hours, he still managed to finish the project on time.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 정답"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G04",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G04",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "___ the small size of the store, we were able to find everything we needed.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "In spite of와 Despite가 둘 다 맞아 정답이 둘이다."
+          },
+          {
+            "n": 3,
+            "question": "___ the store's limited selection, I still found what I was looking for.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 맞아 정답이 둘이다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G04",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "___ the small size of the store, we were able to find everything we needed.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "In spite of와 Despite가 둘 다 정답"
+          },
+          {
+            "n": 3,
+            "question": "___ the store's limited selection, I still found what I was looking for.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 정답"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G28",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G28",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "___ the store is small, there is still a large selection of items.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분 the store is small과 보기가 원본과 똑같다."
+          },
+          {
+            "n": 3,
+            "question": "___ the store is small, customers often find what they need.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분 the store is small과 보기가 원본과 똑같다."
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제의 정답이 모두 Although다."
+      },
+      "B": {
+        "id": "G28",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "___ the store is small, there is still a large selection of items.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분이 원본과 똑같음"
+          },
+          {
+            "n": 3,
+            "question": "___ the store is small, customers often find what they need.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분이 원본과 똑같음"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제 정답이 모두 Although"
+      }
+    },
+    {
+      "id": "G08",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G08",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "The new product was not successful ___ its high price.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "뜻만 봐도 Because of를 고를 수 있고, 뜻이 같은 접속사 Because가 없어 끌리는 보기가 없다."
+          },
+          {
+            "n": 3,
+            "question": "___ the heavy rain, we still managed to finish the work on time.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 맞아 정답이 둘이다."
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      },
+      "B": {
+        "id": "G08",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "The new product was not successful ___ its high price.",
+            "verdict": "fail_q2",
+            "hold_on": null,
+            "reason": "뜻만으로 Because of를 고를 수 있어 끌리는 보기가 없음"
+          },
+          {
+            "n": 3,
+            "question": "___ the heavy rain, we still managed to finish the work on time.",
+            "verdict": "fail_q1",
+            "hold_on": null,
+            "reason": "Despite와 In spite of가 둘 다 정답"
+          }
+        ],
+        "bundle": true,
+        "bundle_reason": ""
+      }
+    },
+    {
+      "id": "G41",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl",
+      "A": {
+        "id": "G41",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본 문장과 보기를 그대로 복사했다."
+          },
+          {
+            "n": 2,
+            "question": "___ the store is small, it still has a large selection of books.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분 the store is small과 보기가 원본과 똑같다."
+          },
+          {
+            "n": 3,
+            "question": "___ the store is small, the shelves are well-stocked.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분 the store is small과 보기가 원본과 똑같다."
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제의 정답이 모두 Although다."
+      },
+      "B": {
+        "id": "G41",
+        "questions": [
+          {
+            "n": 1,
+            "question": "___ the store is small, it carries a wide variety of goods.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "원본을 그대로 복사함"
+          },
+          {
+            "n": 2,
+            "question": "___ the store is small, it still has a large selection of books.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분이 원본과 똑같음"
+          },
+          {
+            "n": 3,
+            "question": "___ the store is small, the shelves are well-stocked.",
+            "verdict": "fail_q3",
+            "hold_on": null,
+            "reason": "앞부분이 원본과 똑같음"
+          }
+        ],
+        "bundle": false,
+        "bundle_reason": "3문제 정답이 모두 Although"
+      }
+    },
+    {
+      "id": "G06",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G06",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: commit이 형용사일 수 있고 이 문장에서 명사로 쓰여야 한다는 설명은 문법적으로 틀렸다."
+      },
+      "B": {
+        "id": "G06",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "commit가 동사 또는 형용사이며 여기서 명사로 쓰여야 한다는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G24",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G24",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: commits를 현재분사라 하며 적합하다고 했고, 문장에 있는 's가 빠졌다고 했다."
+      },
+      "B": {
+        "id": "G24",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "소유격 뒤는 명사 자리라는 규칙을 분명히 뽑지 않았고, commits를 현재분사라고 함"
+      }
+    },
+    {
+      "id": "G05",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G05",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 빈칸에 동사나 동사형이 필요하다고 하고 commitment를 동사형이라고 하는 등 문법이 틀렸다."
+      },
+      "B": {
+        "id": "G05",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "빈칸에 동사나 동사형이 들어가야 하고 commitment가 동사형이라는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G42",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G42",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 학생이 빈칸이 명사 자리임을 인식했다고 했는데, 입력은 소유격을 놓쳐 명사 자리를 못 봤다는 것이다."
+      },
+      "B": {
+        "id": "G42",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "빈칸 단어가 has earned와 일관된 품사여야 한다는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G27",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G27",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 입력은 the company만 보고 's를 놓쳤다는 것인데 학생이 s에만 주목했다고 했고, 형용사·분사인 committed를 동사 형태라고 했다."
+      },
+      "B": {
+        "id": "G27",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "학생이 's를 놓친 것을 s에만 주목했다는 식으로 입력과 다르게 적음"
+      }
+    },
+    {
+      "id": "G35",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G35",
+        "q1": false,
+        "q2": true,
+        "truncated": false,
+        "reason": "질문 1: 규칙은 있지만 will be는 보기 목록에만 있고 끌리는 보기로 뽑지 않았다."
+      },
+      "B": {
+        "id": "G35",
+        "q1": false,
+        "q2": true,
+        "truncated": false,
+        "reason": "will be가 끌리는 보기임을 뽑지 않음"
+      }
+    },
+    {
+      "id": "G37",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G37",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 1: 규칙은 있지만 끌리는 보기 will be를 뽑지 않았다. 질문 2: being ready를 현재 진행형이라고 틀리게 설명했다."
+      },
+      "B": {
+        "id": "G37",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "will be가 끌리는 보기임을 뽑지 않았고, being ready를 현재 진행형이라고 함"
+      }
+    },
+    {
+      "id": "G39",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G39",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 1: 규칙은 있지만 끌리는 보기 will be를 뽑지 않았다. 질문 2: 부사절에서 현재 진행 중임을 나타내야 해서 are를 쓴다는 설명은 틀렸다."
+      },
+      "B": {
+        "id": "G39",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "will be가 끌리는 보기임을 뽑지 않았고, 현재 진행 중임을 나타내야 해서 현재형이라는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G11",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G11",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 1: 규칙은 있지만 will be가 끌리는 보기라는 점을 뽑지 않았다. 질문 2: 암기 카드의 효과가 나타나지 않았다는, 입력에 없는 사실을 지어냈다."
+      },
+      "B": {
+        "id": "G11",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "will be가 끌리는 보기임을 뽑지 않았고, 학생이 시간 부사절임을 인식했다는 등 입력에 없는 사실을 지어냄"
+      }
+    },
+    {
+      "id": "G34",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G34",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 1: 규칙은 있지만 끌리는 보기 will be를 뽑지 않았다. 질문 2: 암기 카드로 이미 외워서 실수하지 않았다는, 입력에 없는 사실을 지어냈다."
+      },
+      "B": {
+        "id": "G34",
+        "q1": false,
+        "q2": false,
+        "truncated": false,
+        "reason": "will be가 끌리는 보기임을 뽑지 않았고, 학생이 암기 카드로 외워 실수하지 않았다고 지어냄"
+      }
+    },
+    {
+      "id": "G33",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G33",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 전치사가 명사 뒤에 사용된다고 했고, 주어 + 동사인 the store is small을 동사구라고 했다."
+      },
+      "B": {
+        "id": "G33",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "전치사가 명사 뒤에 쓰인다고 하고 the store is small을 동사구라고 함"
+      }
+    },
+    {
+      "id": "G38",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G38",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 빈칸 뒤가 주어 + 동사일 때 Because of도 접속사로 올 수 있다고 했는데 Because of는 전치사다."
+      },
+      "B": {
+        "id": "G38",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "절 앞에 Because of가 올 수 있다는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G15",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G15",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 빈칸에 접속부사(连接副词)가 필요하다고 하고 전치사 Despite를 접속사로 묶어 문법이 틀렸다."
+      },
+      "B": {
+        "id": "G15",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "Although를 연결부사라고 하고 Despite를 접속사로 묶는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G07",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G07",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 전치사 Despite, In spite of, Because of를 접속사로 분류하고 Because of가 목적어로 사용된다고 틀리게 설명했다."
+      },
+      "B": {
+        "id": "G07",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "Because of가 일반적으로 목적어로 사용된다는 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G12",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G12",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "질문 2: 빈칸 뒤의 절 the store is small을 빈칸 앞부분이라고 하고, 주어 + 동사인 절을 동사구라고 했다."
+      },
+      "B": {
+        "id": "G12",
+        "q1": true,
+        "q2": false,
+        "truncated": false,
+        "reason": "the store is small을 동사구라고 하고 빈칸 앞 부분이라고 잘못 설명함"
+      }
+    },
+    {
+      "id": "G18",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G18",
+        "pass": false,
+        "reason": "명사가 필요하다고만 하고 소유격 뒤, 동사 앞의 주어 명사 자리라는 핵심 이유를 말하지 않았다."
+      },
+      "B": {
+        "id": "G18",
+        "pass": false,
+        "reason": "소유격 뒤, 동사 앞이라 명사 자리라는 핵심 이유를 말하지 않음"
+      }
+    },
+    {
+      "id": "G36",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G36",
+        "pass": false,
+        "reason": "committed는 과거형이라 현재 상황을 못 나타낸다, commits는 세부사라는 등 틀린 설명이 섞였다."
+      },
+      "B": {
+        "id": "G36",
+        "pass": false,
+        "reason": "committed를 과거형이라 안 된다고 하는 등 틀린 설명이 있고 핵심 규칙이 없음"
+      }
+    },
+    {
+      "id": "G45",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G45",
+        "pass": false,
+        "reason": "소유격 뒤, 동사 앞의 명사 자리라는 핵심 이유가 없고, 오답을 주어와 일치하지 않아서라고 틀리게 설명했다."
+      },
+      "B": {
+        "id": "G45",
+        "pass": false,
+        "reason": "소유격 뒤, 동사 앞이라 명사 자리라는 핵심 이유를 말하지 않음"
+      }
+    },
+    {
+      "id": "G25",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G25",
+        "pass": false,
+        "reason": "committed를 과거 시제 동사로만 보고 시제가 안 맞아 틀렸다고 했으며, commits는 소유격 주어와 일치해야 한다는 틀린 설명을 했다."
+      },
+      "B": {
+        "id": "G25",
+        "pass": false,
+        "reason": "committed를 과거 시제 동사라서 현재 시제 문장에 안 맞는다고 하는 등 틀린 설명이 있음"
+      }
+    },
+    {
+      "id": "G03",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G03",
+        "pass": false,
+        "reason": "정답은 골랐지만 commits를 현재분사라고 하는 등 틀린 문법 설명이 있다."
+      },
+      "B": {
+        "id": "G03",
+        "pass": false,
+        "reason": "commits를 현재분사라고 하는 등 틀린 설명이 있고, 소유격 뒤 명사 자리라는 규칙이 분명하지 않음"
+      }
+    },
+    {
+      "id": "G10",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G10",
+        "pass": false,
+        "reason": "시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않았고, being을 현재 진행형이라고 했다."
+      },
+      "B": {
+        "id": "G10",
+        "pass": false,
+        "reason": "시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않음"
+      }
+    },
+    {
+      "id": "G14",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G14",
+        "pass": false,
+        "reason": "오답 (A) will be를 골랐다."
+      },
+      "B": {
+        "id": "G14",
+        "pass": false,
+        "reason": "오답 will be를 골랐음"
+      }
+    },
+    {
+      "id": "G17",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G17",
+        "pass": false,
+        "reason": "are를 현재 진행형이라 하고 적절하지 않다고 했다가 정답으로 골랐으며, 시간 부사절의 현재형 규칙을 말하지 않았다."
+      },
+      "B": {
+        "id": "G17",
+        "pass": false,
+        "reason": "are를 현재 진행형이라고 하는 틀린 설명이 있고 핵심 규칙을 말하지 않음"
+      }
+    },
+    {
+      "id": "G26",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G26",
+        "pass": false,
+        "reason": "are가 as soon as와 일치한다고만 하고 시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않았으며, being을 현재 진행형이라고 했다."
+      },
+      "B": {
+        "id": "G26",
+        "pass": false,
+        "reason": "시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않음"
+      }
+    },
+    {
+      "id": "G44",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G44",
+        "pass": false,
+        "reason": "are가 현재 진행 중인 상황을 나타내서라고 했고, 시간 부사절에서는 미래 일도 현재형으로 쓴다는 규칙을 말하지 않았다."
+      },
+      "B": {
+        "id": "G44",
+        "pass": false,
+        "reason": "are가 현재 진행 중인 상황을 나타낸다고 했고 시간 부사절 규칙을 말하지 않음"
+      }
+    },
+    {
+      "id": "G21",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G21",
+        "pass": false,
+        "reason": "뜻과 어감만으로 골랐고, 전치사 Despite, In spite of, Because of를 접속사라고 했다."
+      },
+      "B": {
+        "id": "G21",
+        "pass": false,
+        "reason": "뒤에 주어 + 동사가 온다는 이유를 말하지 않고 Despite도 접속사라고 함"
+      }
+    },
+    {
+      "id": "G02",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G02",
+        "pass": false,
+        "reason": "오답 (A) Despite를 골랐다."
+      },
+      "B": {
+        "id": "G02",
+        "pass": false,
+        "reason": "오답 Despite를 골랐음"
+      }
+    },
+    {
+      "id": "G29",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G29",
+        "pass": false,
+        "reason": "뜻만으로 골랐고 빈칸 뒤가 주어 + 동사라 접속사가 온다는 핵심 이유가 없다."
+      },
+      "B": {
+        "id": "G29",
+        "pass": false,
+        "reason": "뜻으로만 고르고 뒤에 주어 + 동사가 온다는 이유를 말하지 않음"
+      }
+    },
+    {
+      "id": "G22",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G22",
+        "pass": false,
+        "reason": "Despite와 In spite of도 적합하다고 하고 더 자연스럽다는 이유로 골라, 뒤가 주어 + 동사라는 핵심 이유가 없다."
+      },
+      "B": {
+        "id": "G22",
+        "pass": false,
+        "reason": "구조 대신 자연스러움으로 고르고 Despite와 In spite of도 적합하다고 함"
+      }
+    },
+    {
+      "id": "G40",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl",
+      "A": {
+        "id": "G40",
+        "pass": false,
+        "reason": "뜻만으로 골랐고 Although와 Despite의 뜻 설명도 틀렸으며, 뒤가 주어 + 동사라는 핵심 이유가 없다."
+      },
+      "B": {
+        "id": "G40",
+        "pass": false,
+        "reason": "뒤에 주어 + 동사가 온다는 이유를 말하지 않음"
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "seed": 20261227,
+  "items": [
+    {
+      "id": "G01",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G02",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G03",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G04",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G05",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G06",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G07",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G08",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G09",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G10",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G11",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G12",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G13",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G14",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G15",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G16",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G17",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G18",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G19",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G20",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G21",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G22",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G23",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 1,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G24",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G25",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G26",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G27",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G28",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G29",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G30",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G31",
+      "task": "generate",
+      "problem_id": "12/21-10",
+      "run": 4,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G32",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G33",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G34",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G35",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 1,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G36",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G37",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G38",
+      "task": "organize",
+      "problem_id": "12/21-18",
+      "run": 2,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G39",
+      "task": "organize",
+      "problem_id": "12/21-10",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G40",
+      "task": "solve",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G41",
+      "task": "generate",
+      "problem_id": "12/21-18",
+      "run": 5,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G42",
+      "task": "organize",
+      "problem_id": "12/21-05",
+      "run": 4,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G43",
+      "task": "generate",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261226-135037/log.jsonl"
+    },
+    {
+      "id": "G44",
+      "task": "solve",
+      "problem_id": "12/21-10",
+      "run": 5,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    },
+    {
+      "id": "G45",
+      "task": "solve",
+      "problem_id": "12/21-05",
+      "run": 3,
+      "log": "llm/runs/baseline-20261227-091101/log.jsonl"
+    }
+  ]
+}

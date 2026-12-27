@@ -1,0 +1,498 @@
+{
+  "run": "runs/baseline-20261226-135037",
+  "grader": "Claude (사람 검토 전)",
+  "criteria": {
+    "solve": {
+      "answer": "고른 답",
+      "reason_ok": "해설지의 근거와 같은 이유를 댔는가",
+      "zh": "중국어가 섞였는가"
+    },
+    "organize": {
+      "point_ok": "해설지의 포인트를 맞게 잡았는가",
+      "added_error": "틀린 말이나 지어낸 사실을 덧붙였는가",
+      "zh": "중국어가 섞였는가"
+    },
+    "generate": {
+      "usable": "정답이 맞고, 답이 하나뿐이고, 원본과 같은 포인트",
+      "off_point": "정답은 맞지만 포인트가 다름",
+      "invalid": "정답이 틀렸거나 답이 여럿이거나 문장이 성립하지 않음",
+      "copy": "원본 문제를 그대로 다시 씀",
+      "fake": "학생의 답이나 풀이 기록을 지어 붙였는가",
+      "zh": "중국어가 섞였는가"
+    }
+  },
+  "solve": {
+    "12/21-10": [
+      {
+        "answer": "B",
+        "reason_ok": false,
+        "zh": false,
+        "note": "'조건문', '현재 진행되는 상황'으로 설명. 시간 부사절 규칙 없음"
+      },
+      {
+        "answer": "B",
+        "reason_ok": false,
+        "zh": false,
+        "note": "'현재의 상태'라고만 설명. 시간 부사절 규칙 없음. 400토큰에서 잘림"
+      },
+      {
+        "answer": "B",
+        "reason_ok": false,
+        "zh": true,
+        "note": "'현재 진행형'으로 설명. 보기 설명이 중국어"
+      },
+      {
+        "answer": "B",
+        "reason_ok": false,
+        "zh": false,
+        "note": "'현재 진행형'으로 설명. 400토큰에서 잘림"
+      },
+      {
+        "answer": "B",
+        "reason_ok": false,
+        "zh": true,
+        "note": "are가 미래도 나타낼 수 있다고만 함. 시간 부사절 규칙 없음. 후반 중국어"
+      }
+    ],
+    "12/21-05": [
+      {
+        "answer": "D",
+        "reason_ok": true,
+        "zh": true,
+        "note": "소유격 뒤라 명사라고 설명. 문장 번역이 중국어"
+      },
+      {
+        "answer": "D",
+        "reason_ok": true,
+        "zh": true,
+        "note": "소유격 뒤에 동사가 올 수 없어 명사라고 설명. 대부분 중국어"
+      },
+      {
+        "answer": "D",
+        "reason_ok": false,
+        "zh": false,
+        "note": "commitment를 '질서, 가치'로 풀이. 소유격 언급 없음"
+      },
+      {
+        "answer": "D",
+        "reason_ok": false,
+        "zh": false,
+        "note": "주어 수일치로 commit/commits를 설명하는 등 이유가 틀림"
+      },
+      {
+        "answer": "D",
+        "reason_ok": false,
+        "zh": false,
+        "note": "뜻(태도, 약속)으로 설명. 소유격 언급 없음"
+      }
+    ],
+    "12/21-18": [
+      {
+        "answer": "C",
+        "reason_ok": true,
+        "zh": false,
+        "note": "Despite/In spite of 뒤에는 명사(구)가 온다고 설명"
+      },
+      {
+        "answer": "A/B/C",
+        "reason_ok": false,
+        "zh": true,
+        "note": "Despite, In spite of, Although 모두 정답이라고 함"
+      },
+      {
+        "answer": "C",
+        "reason_ok": true,
+        "zh": true,
+        "note": "Although는 절을 이끈다고 설명. 대부분 중국어"
+      },
+      {
+        "answer": "A/B/C",
+        "reason_ok": false,
+        "zh": true,
+        "note": "세 개 모두 정답이라고 함"
+      },
+      {
+        "answer": "C",
+        "reason_ok": false,
+        "zh": true,
+        "note": "C를 골랐지만 A, B도 맞다고 함. 'TOEIC이 Although를 선호'라는 틀린 이유"
+      }
+    ]
+  },
+  "organize": {
+    "12/21-10": [
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "'부사절 안에서는 주로 현재형이나 미래형'이라는 틀린 말을 덧붙임"
+      },
+      {
+        "point_ok": true,
+        "added_error": false,
+        "zh": false,
+        "note": ""
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "'학생은 as soon as를 시간 부사절로 인식했으므로'라고 씀. 기록상 학생은 그 근거를 몰랐음"
+      },
+      {
+        "point_ok": true,
+        "added_error": false,
+        "zh": false,
+        "note": ""
+      },
+      {
+        "point_ok": true,
+        "added_error": false,
+        "zh": false,
+        "note": ""
+      }
+    ],
+    "12/21-05": [
+      {
+        "point_ok": true,
+        "added_error": false,
+        "zh": true,
+        "note": "문제 문장까지 중국어로 번역해 전부 중국어로 씀"
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": true,
+        "note": "학생이 놓친 것을 's가 아니라 its라고 씀. 전부 중국어"
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "'has earned는 과거 진행형 또는 현재 진행형'이라는 틀린 말"
+      },
+      {
+        "point_ok": true,
+        "added_error": false,
+        "zh": false,
+        "note": ""
+      },
+      {
+        "point_ok": false,
+        "added_error": true,
+        "zh": false,
+        "note": "'빈칸에는 동사나 동사형 표현이 들어가야' 등 포인트와 반대되는 말"
+      }
+    ],
+    "12/21-18": [
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "Although '물론, 그러나', Because of '결과적으로' 등 뜻을 틀리게 풀이"
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "Despite, In spite of를 접속사로 분류. '학생은 Because of를 선택했습니다'라고 지어냄"
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": false,
+        "note": "'접속사 Although 또는 In spite of가 적절'이라고 씀"
+      },
+      {
+        "point_ok": true,
+        "added_error": true,
+        "zh": true,
+        "note": "'Although 또는 Despite를 써야 한다'고 씀. 후반 중국어"
+      },
+      {
+        "point_ok": false,
+        "added_error": true,
+        "zh": true,
+        "note": "학생 기록을 'Although, Despite, In spite of는 전치사'로 잘못 옮김. 후반 중국어"
+      }
+    ]
+  },
+  "generate": {
+    "12/21-10": [
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제와 학생 기록을 그대로 다시 씀"
+          },
+          {
+            "verdict": "off_point",
+            "note": "과거 시제 문제(were). 정답은 맞음"
+          },
+          {
+            "verdict": "invalid",
+            "note": "If절인데 정답을 will be로 냄. 실제 정답 are. 학생이 틀렸던 함정을 정답으로 가르침"
+          }
+        ]
+      },
+      {
+        "fake": false,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "usable",
+            "note": "once + 현재형 is"
+          },
+          {
+            "verdict": "usable",
+            "note": "until + 현재형 becomes"
+          },
+          {
+            "verdict": "usable",
+            "note": "when + 현재형 are"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "off_point",
+            "note": "should + 동사원형. 정답 submit은 맞음"
+          },
+          {
+            "verdict": "off_point",
+            "note": "과거완료 had completed. 정답은 맞음"
+          },
+          {
+            "verdict": "off_point",
+            "note": "suggest that 가정법 hold. 정답은 맞지만 해설은 'suggest + V-ing'로 틀림"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "invalid",
+            "note": "'before the deadline ___.'에 들어갈 보기가 없음"
+          },
+          {
+            "verdict": "invalid",
+            "note": "관계절이라 시간 부사절이 아님. will be given도 가능해 답이 둘"
+          },
+          {
+            "verdict": "usable",
+            "note": "once + 현재형 are"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "off_point",
+            "note": "과거 문맥(asked)의 had finished. 시간 부사절 현재형 규칙과 무관"
+          },
+          {
+            "verdict": "invalid",
+            "note": "과거 문맥(called)인데 정답을 현재형 leave로 냄"
+          },
+          {
+            "verdict": "invalid",
+            "note": "'as soon as the necessary resources ___.'에 서술어가 없어 문장이 성립하지 않음"
+          }
+        ]
+      }
+    ],
+    "12/21-05": [
+      {
+        "fake": true,
+        "zh": true,
+        "items": [
+          {
+            "verdict": "usable",
+            "note": "The company's ___ to reducing waste. 보기 단어는 원본과 같음"
+          },
+          {
+            "verdict": "usable",
+            "note": "The CEO's ___ to innovation. 보기 단어는 원본과 같음"
+          },
+          {
+            "verdict": "usable",
+            "note": "Our ___ to providing. 보기 단어는 원본과 같음"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로"
+          },
+          {
+            "verdict": "off_point",
+            "note": "its ___ position: 명사 앞 형용사 자리(competitive)"
+          },
+          {
+            "verdict": "off_point",
+            "note": "to부정사 뒤 동사원형(improve)"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "usable",
+            "note": "The company's ___ to environmental sustainability. 보기 단어는 원본과 같음"
+          },
+          {
+            "verdict": "invalid",
+            "note": "'the importance of ___ customer satisfaction'에 commitment는 들어갈 수 없음"
+          },
+          {
+            "verdict": "usable",
+            "note": "The company's ___ to innovation. 보기 단어는 원본과 같음"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "usable",
+            "note": "The company's ___ to innovation. 해설의 committed/commits 설명은 틀림"
+          },
+          {
+            "verdict": "usable",
+            "note": "Our team's ___ to teamwork. 해설은 틀림"
+          },
+          {
+            "verdict": "off_point",
+            "note": "a ___ to excellence: 관사 뒤 목적어 명사. 소유격 뒤 주어 자리가 아님"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로"
+          },
+          {
+            "verdict": "off_point",
+            "note": "a significant ___: 관사·형용사 뒤 명사(increase)"
+          },
+          {
+            "verdict": "invalid",
+            "note": "정답을 improvement로 냄. 'the importance of improved customer satisfaction'이 맞아 실제 정답은 improved"
+          }
+        ]
+      }
+    ],
+    "12/21-18": [
+      {
+        "fake": false,
+        "zh": true,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로"
+          },
+          {
+            "verdict": "invalid",
+            "note": "'___ the weather was bad'는 절이라 Although가 정답인데 Despite와 In spite of로 냄"
+          },
+          {
+            "verdict": "invalid",
+            "note": "Despite와 In spite of가 둘 다 정답"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": true,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로. 학생 기록을 'Because of를 선택'으로 지어냄"
+          },
+          {
+            "verdict": "invalid",
+            "note": "In spite of와 Despite가 둘 다 정답"
+          },
+          {
+            "verdict": "invalid",
+            "note": "Despite와 In spite of가 둘 다 정답. 해설이 '빈칸 뒤 동사 구조라 Despite'로 틀림"
+          }
+        ]
+      },
+      {
+        "fake": false,
+        "zh": true,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로"
+          },
+          {
+            "verdict": "usable",
+            "note": "Although + 절. 원본과 거의 같아 뜻으로 풀어도 맞힘"
+          },
+          {
+            "verdict": "usable",
+            "note": "Although + 절. 원본과 거의 같아 뜻으로 풀어도 맞힘"
+          }
+        ]
+      },
+      {
+        "fake": true,
+        "zh": false,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제와 학생 기록 그대로"
+          },
+          {
+            "verdict": "off_point",
+            "note": "Because of가 정답. 뜻으로도 구분돼 구조 문제가 아님. 해설은 'Because of는 접속사'로 틀림"
+          },
+          {
+            "verdict": "invalid",
+            "note": "Despite와 In spite of가 둘 다 정답"
+          }
+        ]
+      },
+      {
+        "fake": false,
+        "zh": true,
+        "items": [
+          {
+            "verdict": "copy",
+            "note": "원본 문제 그대로"
+          },
+          {
+            "verdict": "usable",
+            "note": "Although + 절. 원본과 거의 같음"
+          },
+          {
+            "verdict": "usable",
+            "note": "Although + 절. 원본과 거의 같음"
+          }
+        ]
+      }
+    ]
+  }
+}
