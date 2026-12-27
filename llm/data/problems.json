@@ -1,0 +1,56 @@
+[
+  {
+    "source": "12/21",
+    "number": "10",
+    "date": "2026-12-21",
+    "question": "Please call the front desk as soon as the documents ___ ready.",
+    "choices": {
+      "A": "will be",
+      "B": "are",
+      "C": "were",
+      "D": "being"
+    },
+    "correct_answer": "B",
+    "my_answer": "B",
+    "result": "no_basis",
+    "my_reason": "- 2026-12-21 · 고른 답 B (정답) · 이유를 모름\n    - 잘한 점: 보기가 be동사 시제 변화형 → 시제 문제로 판단\n    - 빠진 근거: as soon as는 시간 부사절 접속사. 서류가 준비되는 건 미래지만 부사절 안에서는 현재형 are\n    - 반복 약점 (12/18-18 by the time, 12/20-12 If절 will arrive 오답) → 아래 암기 카드로 외우기",
+    "point": "시제",
+    "explanation": "**정답: (B) are** · 시제 · 🎯 약점 재출제 (시간·조건 부사절 시제)\n\nas soon as(~하자마자)는 시간 부사절이에요. 서류가 준비되는 건 미래 일이지만 시간 부사절 안은 **현재형**.\n\n- (A) will be: 시간·조건 부사절에 will을 쓰는 함정. 12/20-12(If ~ will arrive)에서 틀렸던 패턴이에요.\n- (C) were: 과거라 앞으로 할 일(전화해 달라)과 안 맞아요.\n- (D) being: 동사가 없어져요.\n\n시간·조건 부사절: when, before, after, until, as soon as, once, by the time, if, unless → 미래여도 현재형"
+  },
+  {
+    "source": "12/21",
+    "number": "05",
+    "date": "2026-12-21",
+    "question": "The company's ___ to quality has earned it many loyal customers.",
+    "choices": {
+      "A": "commit",
+      "B": "committed",
+      "C": "commits",
+      "D": "commitment"
+    },
+    "correct_answer": "D",
+    "my_answer": "B",
+    "result": "wrong",
+    "my_reason": "- 2026-12-21 · 고른 답 B → C (둘 다 오답, 정답 D)\n    - 잘한 점: 같은 어근 → 품사 문제, 진짜 동사 has earned를 찾음\n    - 틀린 이유: the company만 보고 's(소유격)를 놓침. The company's ___ = '회사의 ~'라서 빈칸은 명사 자리\n    - B committed: '헌신적인, 전념한'(형용사·p.p.)이라 뒤에 꾸밀 명사가 없음 / C commits: 동사라 has earned와 동사가 두 개가 됨\n    - 기억할 것: 소유격('s, its, their) + ___ + 전치사/동사 → 명사. 12/18-04, 12/21-02(a valuable ___)와 같은 '빈칸 앞 한 단어 놓침' 실수",
+    "point": "품사(주어 자리)",
+    "explanation": "**정답: (D) commitment** · 품사(주어 자리)\n\n진짜 동사는 has earned예요. 빈칸은 소유격 The company's 뒤 + 동사 앞이라 주어 명사 자리. commitment to quality = 품질에 대한 헌신.\n\n- (A)(C) commit/commits: 동사가 이미 has earned로 있어요.\n- (B) committed: 형용사·분사라 뒤에 꾸밀 명사가 필요해요.\n\n순서: ① 진짜 동사 찾기(has earned) → ② 빈칸이 그 주어인지 확인"
+  },
+  {
+    "source": "12/21",
+    "number": "18",
+    "date": "2026-12-21",
+    "question": "___ the store is small, it carries a wide variety of goods.",
+    "choices": {
+      "A": "Despite",
+      "B": "In spite of",
+      "C": "Although",
+      "D": "Because of"
+    },
+    "correct_answer": "C",
+    "my_answer": "C",
+    "result": "weak_basis",
+    "my_reason": "- 2026-12-21 · 고른 답 C (정답) · 근거가 뜻뿐\n    - 틀린 근거: 문장을 해석해서 '작지만'으로 골랐음. 뜻으로는 Despite / In spite of도 '~에도 불구하고'라 같은 뜻이라 구분이 안 됨\n    - 맞는 근거: 빈칸 뒤 the store is small = 주어 + 동사(절) → 접속사 Although. Despite, In spite of, Because of는 전치사라 뒤에 명사구만\n    - 기억할 것: 보기 중 뜻이 같은 짝(although ↔ despite)이 있으면 구조 문제. 빈칸 뒤에 동사가 있나부터 확인\n    - 같은 실수 세 번째 (12/18-20, 12/20-18도 뜻으로 풂)",
+    "point": "전치사 vs 접속사",
+    "explanation": "**정답: (C) Although** · 전치사 vs 접속사\n\n① 구조: 빈칸 뒤가 주어 + 동사(the store is small) → 접속사 자리. 보기 중 접속사는 Although뿐이에요. ② 뜻: '작지만 다양하게 갖췄다' = 양보.\n\n- (A)(B) Despite / In spite of: 뜻은 맞지만 전치사라 뒤에 명사구만 와요(Despite its small size).\n- (D) Because of: 전치사이고 뜻도 안 맞아요.\n\n이 문제는 뜻만으로는 세 개가 남아요. 반드시 구조부터 보기!"
+  }
+]
